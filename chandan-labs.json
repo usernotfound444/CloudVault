@@ -1,0 +1,15 @@
+{
+  "name": "CloudVault",
+  "kind": "utility",
+  "category": "Cloud Backup & Storage",
+  "description": "A local-first Windows cloud backup and storage management application with scheduled backups, integrity verification, and reviewed storage cleanup.",
+  "features": [
+    "Google Drive, OneDrive, Dropbox, S3-compatible and WebDAV adapters",
+    "Scheduled incremental backups with verified object reuse",
+    "Resumable OAuth and multipart S3 uploads",
+    "Reviewed Recycle Bin cleanup after SHA-256 verification",
+    "Snapshot recovery and optional client-side encryption"
+  ],
+  "limitations": "Cloud adapters require user credentials and live account validation. WebDAV uploads do not resume. Scheduled jobs require a signed-in Windows session. See the README for other limitations.",
+  "screenshot": "docs/screenshots/overview.png"
+}

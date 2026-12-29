@@ -1,0 +1,6 @@
+{
+  "identifier": "default",
+  "description": "CloudVault desktop permissions",
+  "windows": ["main"],
+  "permissions": ["core:default", "dialog:default"]
+}
