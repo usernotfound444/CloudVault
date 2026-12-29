@@ -60,7 +60,7 @@ cargo test --manifest-path src-tauri/Cargo.toml --lib --locked
 ./scripts/build-release.ps1
 ```
 
-For development use `npm run tauri -- dev`. The [Windows workflow](.github/workflows/windows.yml) runs tests and builds an installer on GitHub Actions. See [testing](docs/TESTING.md) for results and benchmark instructions.
+For development use `npm run tauri -- dev`. The [Windows workflow](.github/workflows/windows.yml) runs tests and builds an installer on GitHub Actions. See [testing](docs/TESTING.md) for results and benchmark instructions and [release verification](docs/RELEASE_VERIFICATION.md) for the installer hash.
 
 ## Recovery and security
 
